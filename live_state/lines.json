@@ -5734,8 +5734,8 @@
    "D": 0.22075781263813846,
    "A": 0.5900380931338794
   },
-  "result": null,
-  "settled": false
+  "result": "D",
+  "settled": true
  },
  "0c21d6b1fcc860152966888ac7ac9d9a": {
   "league": "soccer_brazil_campeonato",
@@ -5791,8 +5791,8 @@
    "D": 0.2772850906702505,
    "A": 0.23579168955163257
   },
-  "result": null,
-  "settled": false
+  "result": "H",
+  "settled": true
  },
  "908ac2d3341c0dd5d86e300affa06f15": {
   "league": "soccer_brazil_campeonato",
@@ -5829,8 +5829,8 @@
    "D": 0.2519349917912012,
    "A": 0.28205950282259373
   },
-  "result": null,
-  "settled": false
+  "result": "A",
+  "settled": true
  },
  "195e2c2a346ef3e4fd8abf18706fb982": {
   "league": "soccer_brazil_campeonato",
@@ -5848,8 +5848,8 @@
    "D": 0.253635620939324,
    "A": 0.41345465202865955
   },
-  "result": null,
-  "settled": false
+  "result": "A",
+  "settled": true
  },
  "ab6bd8fa92a7a680d328f2a92431b856": {
   "league": "soccer_brazil_campeonato",
@@ -5867,8 +5867,8 @@
    "D": 0.26249051607814267,
    "A": 0.2718106089820339
   },
-  "result": null,
-  "settled": false
+  "result": "H",
+  "settled": true
  },
  "60eaf4b69f444336ea8d4b17b8a9c439": {
   "league": "soccer_sweden_superettan",
@@ -5924,8 +5924,8 @@
    "D": 0.2561182922124817,
    "A": 0.2163781527443655
   },
-  "result": null,
-  "settled": false
+  "result": "H",
+  "settled": true
  },
  "bef367df5f1268aa54d5028a259f91e5": {
   "league": "soccer_brazil_campeonato",
@@ -5943,8 +5943,8 @@
    "D": 0.2536576335948172,
    "A": 0.15669923907839758
   },
-  "result": null,
-  "settled": false
+  "result": "H",
+  "settled": true
  },
  "c171096dbd17cc792253463f8cf09a6b": {
   "league": "soccer_brazil_campeonato",
@@ -5962,8 +5962,8 @@
    "D": 0.2800900161047879,
    "A": 0.318445784409429
   },
-  "result": null,
-  "settled": false
+  "result": "A",
+  "settled": true
  },
  "daee481cabfc5ccc30c777d18e2bda08": {
   "league": "soccer_brazil_campeonato",
@@ -5977,9 +5977,9 @@
    "A": 0.2835454308380572
   },
   "pin_close": {
-   "H": 0.4642857612676775,
-   "D": 0.2521688078942652,
-   "A": 0.2835454308380572
+   "H": 0.5040527149928314,
+   "D": 0.24133473387824178,
+   "A": 0.2546125511289268
   },
   "result": null,
   "settled": false
@@ -5996,9 +5996,9 @@
    "A": 0.03403482386897227
   },
   "pin_close": {
-   "H": 0.906999295151407,
-   "D": 0.05896588097962078,
-   "A": 0.03403482386897227
+   "H": 0.9062991180069194,
+   "D": 0.05928208756936787,
+   "A": 0.03441879442371276
   },
   "result": null,
   "settled": false
@@ -6015,9 +6015,142 @@
    "A": 0.35985144566712796
   },
   "pin_close": {
-   "H": 0.3794679931734178,
-   "D": 0.26068056115945426,
-   "A": 0.35985144566712796
+   "H": 0.40850487145747594,
+   "D": 0.29870403043939253,
+   "A": 0.29279109810313164
+  },
+  "result": null,
+  "settled": false
+ },
+ "78e59dc78684b1b59d153bde56710ba3": {
+  "league": "soccer_brazil_campeonato",
+  "league_tier": "liquid",
+  "home": "Bahia",
+  "away": "Atletico Mineiro",
+  "kickoff": "2026-12-03T00:30:00Z",
+  "pin_open": {
+   "H": 0.4987055497813053,
+   "D": 0.24666541021283428,
+   "A": 0.25462904000586034
+  },
+  "pin_close": {
+   "H": 0.4987055497813053,
+   "D": 0.24666541021283428,
+   "A": 0.25462904000586034
+  },
+  "result": null,
+  "settled": false
+ },
+ "cb5725273f12840cd6f8ecc7ac1db23b": {
+  "league": "soccer_brazil_campeonato",
+  "league_tier": "liquid",
+  "home": "Atletico Paranaense",
+  "away": "Sao Paulo",
+  "kickoff": "2026-12-03T00:30:00Z",
+  "pin_open": {
+   "H": 0.5549321144112321,
+   "D": 0.2445906059772256,
+   "A": 0.20047727961154227
+  },
+  "pin_close": {
+   "H": 0.5549321144112321,
+   "D": 0.2445906059772256,
+   "A": 0.20047727961154227
+  },
+  "result": null,
+  "settled": false
+ },
+ "165493c8f1e4f0499e1e4ce2586cdd08": {
+  "league": "soccer_brazil_campeonato",
+  "league_tier": "liquid",
+  "home": "Bragantino-SP",
+  "away": "Fluminense",
+  "kickoff": "2026-12-03T00:30:00Z",
+  "pin_open": {
+   "H": 0.4434753812365353,
+   "D": 0.262445255422758,
+   "A": 0.2940793633407068
+  },
+  "pin_close": {
+   "H": 0.4434753812365353,
+   "D": 0.262445255422758,
+   "A": 0.2940793633407068
+  },
+  "result": null,
+  "settled": false
+ },
+ "6e655b12fa409ea135d7e114cd7aec55": {
+  "league": "soccer_brazil_campeonato",
+  "league_tier": "liquid",
+  "home": "Remo",
+  "away": "Corinthians",
+  "kickoff": "2026-12-03T00:30:00Z",
+  "pin_open": {
+   "H": 0.21322226166584748,
+   "D": 0.2572812216740042,
+   "A": 0.5294965166601483
+  },
+  "pin_close": {
+   "H": 0.21322226166584748,
+   "D": 0.2572812216740042,
+   "A": 0.5294965166601483
+  },
+  "result": null,
+  "settled": false
+ },
+ "cc7fce6d5621c8f33842c205d48da2ae": {
+  "league": "soccer_brazil_campeonato",
+  "league_tier": "liquid",
+  "home": "Cruzeiro",
+  "away": "Internacional",
+  "kickoff": "2026-12-03T00:30:00Z",
+  "pin_open": {
+   "H": 0.42596888633394026,
+   "D": 0.23357147205270862,
+   "A": 0.3404596416133511
+  },
+  "pin_close": {
+   "H": 0.42596888633394026,
+   "D": 0.23357147205270862,
+   "A": 0.3404596416133511
+  },
+  "result": null,
+  "settled": false
+ },
+ "6d6c976ccb5f9c3e83ca1d91fca1ac17": {
+  "league": "soccer_brazil_campeonato",
+  "league_tier": "liquid",
+  "home": "Grêmio",
+  "away": "Mirassol",
+  "kickoff": "2026-12-03T00:30:00Z",
+  "pin_open": {
+   "H": 0.49765232212809846,
+   "D": 0.2530018425960477,
+   "A": 0.2493458352758539
+  },
+  "pin_close": {
+   "H": 0.49765232212809846,
+   "D": 0.2530018425960477,
+   "A": 0.2493458352758539
+  },
+  "result": null,
+  "settled": false
+ },
+ "f4e844987778d578b937092566e91229": {
+  "league": "soccer_brazil_campeonato",
+  "league_tier": "liquid",
+  "home": "Vasco da Gama",
+  "away": "Vitoria",
+  "kickoff": "2026-12-03T00:30:00Z",
+  "pin_open": {
+   "H": 0.6461260788827172,
+   "D": 0.19951355672753884,
+   "A": 0.15436036438974393
+  },
+  "pin_close": {
+   "H": 0.6461260788827172,
+   "D": 0.19951355672753884,
+   "A": 0.15436036438974393
   },
   "result": null,
   "settled": false

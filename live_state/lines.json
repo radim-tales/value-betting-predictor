@@ -5981,8 +5981,8 @@
    "D": 0.21597955191274523,
    "A": 0.21913003099481257
   },
-  "result": null,
-  "settled": false
+  "result": "H",
+  "settled": true
  },
  "b7cfd6b3b43668980874ccc787032ae2": {
   "league": "soccer_brazil_campeonato",
@@ -6000,8 +6000,8 @@
    "D": 0.05914117774871012,
    "A": 0.03171559685192056
   },
-  "result": null,
-  "settled": false
+  "result": "D",
+  "settled": true
  },
  "2feedbf9bb8b37087910d1a2b6037955": {
   "league": "soccer_brazil_campeonato",
@@ -6019,8 +6019,8 @@
    "D": 0.26073278842627867,
    "A": 0.39689811094248345
   },
-  "result": null,
-  "settled": false
+  "result": "D",
+  "settled": true
  },
  "78e59dc78684b1b59d153bde56710ba3": {
   "league": "soccer_brazil_campeonato",
@@ -6038,8 +6038,8 @@
    "D": 0.23570474326286334,
    "A": 0.26986256557814003
   },
-  "result": null,
-  "settled": false
+  "result": "H",
+  "settled": true
  },
  "cb5725273f12840cd6f8ecc7ac1db23b": {
   "league": "soccer_brazil_campeonato",
@@ -6057,8 +6057,8 @@
    "D": 0.20657649113416357,
    "A": 0.11300465246641984
   },
-  "result": null,
-  "settled": false
+  "result": "D",
+  "settled": true
  },
  "165493c8f1e4f0499e1e4ce2586cdd08": {
   "league": "soccer_brazil_campeonato",
@@ -6076,8 +6076,8 @@
    "D": 0.21943180724951106,
    "A": 0.1721004094944641
   },
-  "result": null,
-  "settled": false
+  "result": "H",
+  "settled": true
  },
  "6e655b12fa409ea135d7e114cd7aec55": {
   "league": "soccer_brazil_campeonato",
@@ -6095,8 +6095,8 @@
    "D": 0.2598593988118719,
    "A": 0.5408996013033921
   },
-  "result": null,
-  "settled": false
+  "result": "A",
+  "settled": true
  },
  "cc7fce6d5621c8f33842c205d48da2ae": {
   "league": "soccer_brazil_campeonato",
@@ -6114,8 +6114,8 @@
    "D": 0.23677505746360478,
    "A": 0.30415683256009846
   },
-  "result": null,
-  "settled": false
+  "result": "H",
+  "settled": true
  },
  "6d6c976ccb5f9c3e83ca1d91fca1ac17": {
   "league": "soccer_brazil_campeonato",
@@ -6133,8 +6133,8 @@
    "D": 0.2463052403535114,
    "A": 0.2169094265008058
   },
-  "result": null,
-  "settled": false
+  "result": "H",
+  "settled": true
  },
  "f4e844987778d578b937092566e91229": {
   "league": "soccer_brazil_campeonato",
@@ -6152,7 +6152,7 @@
    "D": 0.18880251633319395,
    "A": 0.13469317047762874
   },
-  "result": null,
-  "settled": false
+  "result": "H",
+  "settled": true
  }
 }

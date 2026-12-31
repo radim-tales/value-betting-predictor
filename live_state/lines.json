@@ -6154,5 +6154,176 @@
   },
   "result": "H",
   "settled": true
+ },
+ "905c8e5ba35705d3021ddbf34bbf6488": {
+  "league": "soccer_brazil_campeonato",
+  "league_tier": "liquid",
+  "home": "Atletico Mineiro",
+  "away": "Juventude",
+  "kickoff": "2027-01-27T18:00:00Z",
+  "pin_open": {
+   "H": 0.5831980696975049,
+   "D": 0.251404455264898,
+   "A": 0.16539747503759708
+  },
+  "pin_close": {
+   "H": 0.5831980696975049,
+   "D": 0.251404455264898,
+   "A": 0.16539747503759708
+  },
+  "result": null,
+  "settled": false
+ },
+ "cb2b3821a6ab6c96b8f58d1e97f57511": {
+  "league": "soccer_brazil_campeonato",
+  "league_tier": "liquid",
+  "home": "Atletico Paranaense",
+  "away": "Santos",
+  "kickoff": "2027-01-27T18:00:00Z",
+  "pin_open": {
+   "H": 0.4170596483233554,
+   "D": 0.2859200224217435,
+   "A": 0.29702032925490107
+  },
+  "pin_close": {
+   "H": 0.4170596483233554,
+   "D": 0.2859200224217435,
+   "A": 0.29702032925490107
+  },
+  "result": null,
+  "settled": false
+ },
+ "e390368e0edd499c80fe09ded3f49c8e": {
+  "league": "soccer_brazil_campeonato",
+  "league_tier": "liquid",
+  "home": "Sao Paulo",
+  "away": "Bahia",
+  "kickoff": "2027-01-27T18:00:00Z",
+  "pin_open": {
+   "H": 0.44433403880706185,
+   "D": 0.2744520721069997,
+   "A": 0.2812138890859384
+  },
+  "pin_close": {
+   "H": 0.44433403880706185,
+   "D": 0.2744520721069997,
+   "A": 0.2812138890859384
+  },
+  "result": null,
+  "settled": false
+ },
+ "600dfd5382857160bd6620125450e706": {
+  "league": "soccer_brazil_campeonato",
+  "league_tier": "liquid",
+  "home": "Grêmio",
+  "away": "Bragantino-SP",
+  "kickoff": "2027-01-27T18:00:00Z",
+  "pin_open": {
+   "H": 0.40233361685046276,
+   "D": 0.2837877609673232,
+   "A": 0.31387862218221413
+  },
+  "pin_close": {
+   "H": 0.40233361685046276,
+   "D": 0.2837877609673232,
+   "A": 0.31387862218221413
+  },
+  "result": null,
+  "settled": false
+ },
+ "d28413c58526025bd52cb9225ad860f2": {
+  "league": "soccer_brazil_campeonato",
+  "league_tier": "liquid",
+  "home": "Vasco da Gama",
+  "away": "Corinthians",
+  "kickoff": "2027-01-27T18:00:00Z",
+  "pin_open": {
+   "H": 0.4505235103826847,
+   "D": 0.27846462493264806,
+   "A": 0.27101186468466737
+  },
+  "pin_close": {
+   "H": 0.4505235103826847,
+   "D": 0.27846462493264806,
+   "A": 0.27101186468466737
+  },
+  "result": null,
+  "settled": false
+ },
+ "a7c39f06954db34bcc96ef36cda4c995": {
+  "league": "soccer_brazil_campeonato",
+  "league_tier": "liquid",
+  "home": "Vitoria",
+  "away": "Cruzeiro",
+  "kickoff": "2027-01-27T18:00:00Z",
+  "pin_open": {
+   "H": 0.29591914092187266,
+   "D": 0.27379863446351277,
+   "A": 0.4302822246146146
+  },
+  "pin_close": {
+   "H": 0.29591914092187266,
+   "D": 0.27379863446351277,
+   "A": 0.4302822246146146
+  },
+  "result": null,
+  "settled": false
+ },
+ "2537b3abd9ebd4b999c65eff7004788c": {
+  "league": "soccer_brazil_campeonato",
+  "league_tier": "liquid",
+  "home": "Vila Nova",
+  "away": "Flamengo",
+  "kickoff": "2027-01-27T18:00:00Z",
+  "pin_open": {
+   "H": 0.16955598839675357,
+   "D": 0.22884766236962834,
+   "A": 0.6015963492336182
+  },
+  "pin_close": {
+   "H": 0.16955598839675357,
+   "D": 0.22884766236962834,
+   "A": 0.6015963492336182
+  },
+  "result": null,
+  "settled": false
+ },
+ "8b6c1159cfca692b292dec03b6ed6abd": {
+  "league": "soccer_brazil_campeonato",
+  "league_tier": "liquid",
+  "home": "Fluminense",
+  "away": "Mirassol",
+  "kickoff": "2027-01-27T18:00:00Z",
+  "pin_open": {
+   "H": 0.5832062618526525,
+   "D": 0.236195999019883,
+   "A": 0.18059773912746452
+  },
+  "pin_close": {
+   "H": 0.5832062618526525,
+   "D": 0.236195999019883,
+   "A": 0.18059773912746452
+  },
+  "result": null,
+  "settled": false
+ },
+ "d0cbfef9bfa1440835032f02d62987e1": {
+  "league": "soccer_brazil_campeonato",
+  "league_tier": "liquid",
+  "home": "Palmeiras",
+  "away": "Fortaleza",
+  "kickoff": "2027-01-27T18:00:00Z",
+  "pin_open": {
+   "H": 0.688072153300809,
+   "D": 0.19153791555927516,
+   "A": 0.12038993113991582
+  },
+  "pin_close": {
+   "H": 0.688072153300809,
+   "D": 0.19153791555927516,
+   "A": 0.12038993113991582
+  },
+  "result": null,
+  "settled": false
  }
 }
